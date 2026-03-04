@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Abstract Factory</title>
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+
+<h1>Abstract Factory - Formularios</h1>
+
+<button onclick="changeFamily('neo')">Neo</button>
+<button onclick="changeFamily('glass')">Glass</button>
+<button onclick="changeFamily('dark')">Dark</button>
+<button onclick="changeFamily('minimal')">Minimal</button>
+
+<div id="container"></div>
+
+<script src="Interfaces/AbstractFactory.js"></script>
+<script src="Interfaces/Form.js"></script>
+<script src="Interfaces/Input.js"></script>
+<script src="Interfaces/Button.js"></script>
+
+<script src="Factories/NeoFactory.js"></script>
+<script src="Factories/GlassFactory.js"></script>
+<script src="Factories/DarkFactory.js"></script>
+<script src="Factories/MinimalFactory.js"></script>
+
+<script src="Script.js"></script>
+
+</body>
+</html>

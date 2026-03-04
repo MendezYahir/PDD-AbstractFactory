@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+form {
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.neo {
+    background: white;
+    border: 3px solid black;
+    box-shadow: 5px 5px 0px black;
+}
+
+
+.glass {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(8px);
+    border-radius: 15px;
+}
+
+.dark {
+    background: #0f172a;
+    color: white;
+}
+
+.minimal {
+    background: white;
+    border-radius: 8px;
+}
